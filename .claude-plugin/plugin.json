@@ -1,0 +1,10 @@
+{
+  "name": "game-studio",
+  "version": "0.1.0",
+  "description": "Helps create any video game with Claude: game concept and design document, characters, worlds and levels, safe workflow with task reports, and release on Steam. Focused on Unreal Engine 5, works for Unity and Godot too.",
+  "author": {
+    "name": "@zim"
+  },
+  "license": "MIT",
+  "keywords": ["game-dev", "unreal-engine", "unity", "godot", "game-design", "steam"]
+}

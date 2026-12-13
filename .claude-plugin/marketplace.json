@@ -1,0 +1,13 @@
+{
+  "name": "game-studio",
+  "owner": {
+    "name": "@zim"
+  },
+  "plugins": [
+    {
+      "name": "game-studio",
+      "source": "./",
+      "description": "Helps create any video game with Claude: concept and design document, characters, worlds, safe workflow with task reports, and release on Steam."
+    }
+  ]
+}
